@@ -35,7 +35,7 @@ console.log(thirdDiv);
 
 let dynamicP = document.createElement("p");
 
-let text = document.createTextNode("Soy dinámico!")
+let text = document.createTextNode("Soy dinámico!");
 
 dynamicP.appendChild(text);
 
